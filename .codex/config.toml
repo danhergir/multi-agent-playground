@@ -1,0 +1,6 @@
+[features]
+multi_agent = true
+
+[multi_agent]
+max_agents = 3
+max_turns = 3
